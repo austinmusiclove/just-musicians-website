@@ -67,7 +67,7 @@ get_header();
                 <?php get_template_part('template-parts/messages/send-message-modal', '', []); ?>
 
                 <div class="relative pt-6 pb-6 md:pb-14">
-                    <div class="absolute -mx-4 md:mx-0 top-0 md:-left-8 lg:-left-12 h-full z-0 bg-yellow-10 border-b border-b-yellow/60 w-screen"></div>
+                    <div class="absolute viewport-bleed top-0 h-full z-0 bg-yellow-10 border-b border-b-yellow/60"></div>
                     <a class="inline-flex items-center gap-1 text-14 text-black/60 hover:text-black mb-8 sm:mb-12 z-10 relative" href="<?php echo site_url('/my-events/'); ?>">
                         <span>←</span>
                         <span>Back to My Events</span>

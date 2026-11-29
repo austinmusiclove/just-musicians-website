@@ -85,7 +85,7 @@ get_header();
             >
 
                 <div class="relative pt-6">
-                    <div class="absolute -mx-4 md:mx-0 top-0 md:-left-8 lg:-left-12 h-full z-0 bg-yellow-10 border-b border-b-yellow/60 w-screen"></div>
+                    <div class="absolute viewport-bleed top-0 h-full z-0 bg-yellow-10 border-b border-b-yellow/60"></div>
                     <a class="inline-flex items-center gap-1 text-14 text-black/60 hover:text-black mb-8 sm:mb-16 relative z-10"
                         href="<?php echo site_url('/applications/'); ?>">
                         <span>←</span>
