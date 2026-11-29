@@ -1,11 +1,9 @@
 Critical bugs
+    figure out why jenandersmusic@gmail.com could not sign up with username password but could with google. sign up submit button flashed and went back to normal and no err message
     **figure out why i'm getting tons of requests for artist and performance pages; is it my aws server doing something?
     Make sure i am compliant with laws on cookies (google analytics)
     Add customer support page
 SEO
-    ***Canonical for live music page is blog; also fix join and any other public template route pages
-        put live music in footer
-        meta description and title for join page
     ***Preferred Vendor program or Ad space Launch Partnership program
         Ad space and Luanch Partnership program for backlinks
         include ad space in sidebars or at bottom of category pages certain pages have preferred ads; others are just random
@@ -21,8 +19,6 @@ SEO
         **add somewhere on the page that bands can apply to be recommended on the page
         add pricing for the specific service of the category and location
     **price estimator for live band in austin tx
-    **Add main category for listings to add to meta title and description to keep them unique from each other
-    **change join page to a regular page so i can use seo plugin on it
     **Articles that focus on event type like "Bands in Austin, Texas for Corporate Event"
     **Link only to related categories in same city not all categories
     Get backlinks to category locale pages
@@ -38,10 +34,8 @@ SEO
     single listing pages
         images and video in media slider do not show without js and probably do not get indexed either
     performance
-        ***optimize images; del big images that exist safely;
-            free up server space; cloudways server is starting at 46.67 GB out of 59.01 GB (now 30.32)
-                remove orphan images from server
-                reupload large files that are being utilized
+        **optimize images; del big images that exist safely; cloudways server is starting at 46.67 GB out of 59.01 GB (now 29.16)
+            reupload large files that are being utilized
         preload iframes somehow and store them somehow so they can be preloaded
         compress images on home
         cache lifetimes for html (need to be careful caching html especially back end pages and admin pages that need to respond quickly to changes and be different for different users)
@@ -50,6 +44,49 @@ SEO
     system for keeping data accurate by scraping artist websites and comparing information
     Texas Music Office backlink; might need to have LLC; maybe i can use Hickory
 Escrow
+    Offer flow
+        My Gigs
+            Musician can send offer after an inquiry with cost, deposit, terms, payment methods including pay outside platform, potential add ons, contract to sign
+            Musician can view/edit offer from My Gigs
+            When offer is made, switch to offer status which is awaiting response from musician perspective
+            Offer shows as part of response to inquiry
+            Gig status changed to Hired after offer purchased even if they paid off platform
+            Offer needs expiration date
+            Proposal will contain offer data
+        My Events
+            Buyer can view and buy offer from Single Event page applicants
+            Single event page shows hired musicians on details page once offer is purchased
+            Offer status when offer is made
+        Checkout
+            When you buy you see a checkout screen where you can choose payment method including pay outside platform or pay through platform with fees, buy insurance and other add-ons from the musician
+            Do not allow purchase until contract e-signed if any
+            Order confirmation screen and email with link to event page and contact details for musician and refund/cancellation options
+            Calendar invites for both parties
+            Choose payment method including on platform with arbitration, on platform no arbitration, and off platform (list methods accepted by musician)
+        After event date
+            Both parties get asked to leave a review if offer was purchased
+            Offer expires so it is not shown in messages any more and maybe different status in event applicant card
+        Messages
+            **Maybe send inquiry responses and offers as messages and don't edit them from the my gigs and my events screen; instead those screens direct you to the messages tab
+            If there is an open inquiry in the conversation, allow sending offer button that takes you to my gigs page where you can add/edit the offer
+            Make messages inquriy change to post attachment so that you can attach event or proposal or offer
+            Can create/send offer from messages screen or from my gigs page as response
+            Need conversation group for inquiry
+            On messages tab you should be able to find inquiries or remove messages tab from navigation and only get to it from My Gigs and My Events
+            Musician sees Show Inquiry(ies) button and "Make Offer" buttons that then ask you to pick the inquiry that they are for whether it is one or many available; list all inquiries between them and convo participants
+            Handle multiple inquiries per convo
+            Need way to filter messages by event (My Events not gigs) on messages page if you have events
+    Transactions UX
+        Payouts nav item
+        Use stripe components or dashboard
+            Connect banks
+            Initiate payout
+        Transactions
+            See history of on-platform-transactions
+            Initiate refunds
+        Taxes
+            Submit info
+            Get docs
     explore legal issues
         create generic and customizable performance contract
     offer
@@ -68,26 +105,33 @@ Escrow
         musicians bring stripe account or white labeled
         can i charge the client's card for the rest of the payment after the gig?
 My Listing dashboard
-    ***make badges available for them to put on their websites for backlinks
-    listing review status (require manual review to publish listing to avoid spam)
-    when publish listing for first time, redirect to my listing page
-    *back to listings button (wait til i have the listing back end page and it will go back to that)
-    show search rank in their area and how to improve it
-    view/edit/delete buttons
-    view/manage reviews
-    button to submit request for review from an email address
-    notifications to add key parts of the listing
+    Dashboard tab
+        listing status (require manual review to publish listing to avoid spam)
+        view/edit/delete buttons
+        Search rank
+            apply for community partnership and verifications
+            ***make badges available for them to put on their websites for backlinks (somehow need to incentivize brand mention instead of just badge)
+            show search rank in their area and how to improve it
+            notifications to add key parts of the listing
+    Reviews tab
+        button to submit request for review from an email address
+        view/manage
+    Flow
+        when publish listing for first time, redirect to listing dashboard page
+        back to listing dahsboard button in listing form
 Listing lifecycle
     ***Join page funnel improvement
-        multi slide form similar to inquiry pop up but not a modal that will start with account info then minimual listing info and media
-        after completion say congrats, go here to update your listing to increase rank
-        logged in state skips the first slide with account info
         add copy explaining why you should join similar to gigsalad
+        multi slide form similar to inquiry pop up but not a modal that will start with account info then minimual listing info and media
+        logged in state skips the first slide with account info
         maybe sign them up without password and log them in and send email to change password; need to allow sign up through google too
+        after completion say congrats, go here to update your listing to increase rank; Listing publish email with same content for all published listings
+        search rank info on listing form (maybe display in preview and make search listing the default preview tab)
+        create login from email link flow
         maybe redirect all sign ups to a certain page that asks if you are a musician or buyer and clicking musician goes to join page with basic form
     **Drip campaign to all users wtih a listing; separate drip for draft and pending that can be terminated when they publish
     Create a way to detect duplicate listings based on duplicate emails, websites, spotify etc. between a claimed and unclaimed listing
-    Warn you already have a listing and need to claim if you enter the same Spotify or website as another listing in listing form
+        Warn you already have a listing and need to claim if you enter the same Spotify or website as another listing in listing form
 Musician Pricing Page
     Tab on pricing page
     Verification call option (one per account)
@@ -131,6 +175,8 @@ Listing form
     ***Add press mentions to form
     **accept stage plots of any shape; some that have been uploaded are too wide for the 4:3
     **accept pdf for stage plots
+    **Add main category for listings to add to meta title and description to keep them unique from each other
+    *Allow images of different sizes; maybe gallery wall of images on page
     *Add event insurance (later sell insurance policies here)
     *when required field missing blocks submission, if browser does not support the annimation im doing to show the field, it looks like nothing happens; add an error toast
     *allow adding venue (notify Sherita Perez sheritaperezmusic@gmail.com this has been added)
@@ -205,9 +251,9 @@ Single Event page
     Support venue location
     Support filtering applicants for unread; just go to the notifications table instad of the proposal index
     Add image slider to applicant card or add more images into slider
-    Send message button should send a message that has the proposal/event attached to it so that it can be displayed in the convo nicely
-    Conversation group for events; link from send message success on event applicant card
-    Add a way to click to convo in send message modal for a particular listing if one exists
+    **Send message button should send a message that has the proposal/event attached to it so that it can be displayed in the convo nicely
+    **Conversation group for events; link from send message success on event applicant card
+    **Add a way to click to convo in send message modal for a particular listing if one exists or replace send message with go to convo when one exists
 My Events page (for buyers)
     *Make events show all by default and leave upcoming and past options there; to avoid confusion
     *Connect to conversation if one exists on applicant cards instead of send message button
@@ -409,9 +455,26 @@ UX Questions
         Maybe as paid feature
     Should you lose ability to access or send messages if you don't meet conditions?
         Buyers can always message an applicant listing or proposal listing
-        Listings can always message a buyer who booked them for an upcoming event or responded to their proposal
+        Listings can always message a buyer who booked them for an upcoming event or responded to their proposal (need click to convo from my gigs)
         Listings can only message if they have an open conversation started by the buyer
         Once conversation is open between a buyer and listing, it is open
         Buyers can silence conversation to avoid getting too many unwanted messages from listing
     When should users be prompted to review?
         A day after an event ends it should send an email to invite to review and in event list/calendar it should have a button to review past events if they had an accepted offer
+    Should inquiry responses and offers be sent as messages and not allow edit them from the my gigs and my events screen? instead those screens direct you to the messages tab
+    What is the best way to get users to sign in and create a listing in one flow?
+    What are the legal risks with collecting payments?
+        Passing on card processing to buyer can be an issue if not done properly
+        If not a direct charge, the charge back goes to me, not the seller. Anything refundable by the platform
+        Need to clearly state what is non reufndable to buyer. How do i document this?
+            Unchecked acceptance box to agree to terms that user must manually check.
+            When the buyer clicks "Pay," save a permanent record in your WordPress database tied to the Stripe PaymentIntent ID containing:
+                Exact timestamp (UTC) the checkbox was checked
+                Buyer's IP address and browser User-Agent
+                Exact verbatim text of the policy shown to them at that moment
+                Booking event date, venue, and agreed gig price
+            Screenshot of checkout screen with the terms showing
+            Post-Purchase Confirmation Email & Message Logs
+                reiterate the non-refundable deposit terms and scheduled balance charge date;
+                keep all on-platform messages between the buyer and musician (such as the buyer asking to cancel outside the window) to attach to the dispute
+

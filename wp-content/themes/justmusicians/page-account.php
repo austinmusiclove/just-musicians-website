@@ -1,7 +1,5 @@
 <?php
 
-if (!is_user_logged_in()) { wp_redirect(site_url()); } // Don't allow non logged in users to see this page
-
 $account_settings = get_account_settings();
 
 get_header();
@@ -33,7 +31,8 @@ get_header();
                       <?php echo get_template_part('template-parts/account/sidebar', '', [ 'collapsible' => false ]); ?>
                     </div>
                 </div>
-                <div class="col sm:col-span-4 md:col-span-3 py-6 md:py-12">
+
+                <div class="col sm:col-span-4 md:col-span-6 py-6 md:py-12">
 
 
                     <!-- Heading -->
@@ -41,48 +40,57 @@ get_header();
                         <a href="/account"><h1 class="font-bold text-22 sm:text-25">Account Settings</h1></a>
                     </div>
 
-                    <!-- Prompt user to fill out required fields if they have pending notifications -->
-                    <div class="text-16 bg-yellow-60 p-2 pr-8 text-center sticky w-full mb-8"
-                        x-data="{
-                            closed: false,
-                            get show() { return !this.closed && get_notification_count(notifications, 'account') > 0; },
-                        }"
-                        x-show="show" x-cloak
-                    >
-                        <span>Complete your profile by including a display name and a profile image.</span>
-                        <img class="close-button opacity-60 hover:opacity-100 absolute top-0.5 right-0.5 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>" alt="Dismiss notification" x-on:click="closed = true"/>
-                    </div>
+                    <?php if (!is_user_logged_in()) { ?>
 
-                    <!-- Settings -->
-                    <div class="flex flex-col gap-8 md:col-span-6 pb-4">
+                        <?php get_template_part('template-parts/global/empty-states/sign-in-to-access', '', [ 'message' => 'edit account settings' ]); ?>
 
-                        <!-- Display Name -->
-                        <?php echo get_template_part('template-parts/account/settings/display-name', '', []); ?>
+                    <?php } else { ?>
 
-                        <!-- Organization -->
-                        <?php echo get_template_part('template-parts/account/settings/organization', '', []); ?>
+                        <!-- Prompt user to fill out required fields if they have pending notifications -->
+                        <div class="text-16 bg-yellow-60 p-2 pr-8 text-center sticky w-full mb-8"
+                            x-data="{
+                                closed: false,
+                                get show() { return !this.closed && get_notification_count(notifications, 'account') > 0; },
+                            }"
+                            x-show="show" x-cloak
+                        >
+                            <span>Complete your profile by including a display name and a profile image.</span>
+                            <img class="close-button opacity-60 hover:opacity-100 absolute top-0.5 right-0.5 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>" alt="Dismiss notification" x-on:click="closed = true"/>
+                        </div>
 
-                        <!-- Position -->
-                        <?php echo get_template_part('template-parts/account/settings/position', '', []); ?>
+                        <!-- Settings -->
+                        <div class="flex flex-col gap-8 md:col-span-6 pb-4">
 
-                        <!-- Profile Image -->
-                        <?php echo get_template_part('template-parts/account/settings/profile-image', '', []); ?>
+                            <!-- Display Name -->
+                            <?php echo get_template_part('template-parts/account/settings/display-name', '', []); ?>
 
-                    </div>
+                            <!-- Organization -->
+                            <?php echo get_template_part('template-parts/account/settings/organization', '', []); ?>
+
+                            <!-- Position -->
+                            <?php echo get_template_part('template-parts/account/settings/position', '', []); ?>
+
+                            <!-- Profile Image -->
+                            <?php echo get_template_part('template-parts/account/settings/profile-image', '', []); ?>
+
+                        </div>
 
 
-                    <!-- Submit button -->
-                    <button type="submit" class="htmx-submit-button my-8 w-fit relative rounded text-14 font-bold py-2 px-3 bg-navy text-white disabled:opacity-50"
-                        x-ref="submitButton"
-                    >
-                        <span class="htmx-indicator-replace">Save Settings</span>
-                        <span class="absolute inset-0 flex items-center justify-center htmx-indicator">
-                            <?php echo get_template_part('template-parts/global/spinner', '', ['size' => '4', 'color' => 'white']); ?>
-                        </span>
-                    </button>
+                        <!-- Submit button -->
+                        <button type="submit" class="htmx-submit-button my-8 w-fit relative rounded text-14 font-bold py-2 px-3 bg-navy text-white disabled:opacity-50"
+                            x-ref="submitButton"
+                        >
+                            <span class="htmx-indicator-replace">Save Settings</span>
+                            <span class="absolute inset-0 flex items-center justify-center htmx-indicator">
+                                <?php echo get_template_part('template-parts/global/spinner', '', ['size' => '4', 'color' => 'white']); ?>
+                            </span>
+                        </button>
 
+                    <?php } ?>
 
                 </div>
+
+
             </div>
         </div>
 

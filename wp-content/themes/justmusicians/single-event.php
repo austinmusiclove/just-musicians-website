@@ -36,6 +36,7 @@ get_header();
             </div>
             <div class="col md:col-span-6 pb-6 md:pb-12"
                 x-data="{
+                    showSendMessageModal: false,
                     collectionsMap:  <?php echo clean_arr_for_doublequotes($collections_map); ?>,
                     showEditForm: <?php echo $default_tab === 'edit' ? 'true' : 'false'; ?>,
                     eventId:        '<?php echo get_the_ID(); ?>',
@@ -63,6 +64,7 @@ get_header();
                 }"
                 x-on:update-event="_updateEvent($event.detail.event); showEditForm = false;"
             >
+                <?php get_template_part('template-parts/messages/send-message-modal', '', []); ?>
 
                 <div class="relative pt-6 pb-6 md:pb-14">
                     <div class="absolute -mx-4 md:mx-0 top-0 md:-left-8 lg:-left-12 h-full z-0 bg-yellow-10 border-b border-b-yellow/60 w-screen"></div>
@@ -125,4 +127,5 @@ get_header();
 </div>
 
 <?php
+
 get_footer();
