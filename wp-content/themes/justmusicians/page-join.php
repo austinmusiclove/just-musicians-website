@@ -1,17 +1,5 @@
 <?php
 
-// Post data
-
-// Set meta title and description
-$meta_title = "Join Hire Musicians | Free Live Music Booking Platform for Artists";
-$meta_description = "Stop losing gig money to platform fees. Join Hire Musicians to showcase your music, accept gig requests, and deal directly with buyers for free.";
-add_filter( 'pre_get_document_title', function ( $title ) use ( $meta_title ) {
-        return esc_html( $meta_title );
-});
-add_action( 'wp_head', function () use ( $meta_description ) {
-    echo '<meta name="description" content="' . esc_attr( $meta_description ) . '">' . "\n";
-}, 1);
-
 
 // Breadcrumb
 // Future state will be Home / Live Music in Locale / Category

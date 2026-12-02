@@ -4,23 +4,25 @@ Critical bugs
     Make sure i am compliant with laws on cookies (google analytics)
     Add customer support page
 SEO
-    ***Preferred Vendor program or Ad space Launch Partnership program
-        Ad space and Luanch Partnership program for backlinks
-        include ad space in sidebars or at bottom of category pages certain pages have preferred ads; others are just random
-    ***improve links for community partners and listing features with proper link attirbutes noreferrer noopener and target plank
-    ***Add slider for affiliates and recommended vendor cards etc.
-    ***optimize llms.txt with lots of links and auto build it on request; add about and faq and other pages
-        add procedure for adding new locale category including adding posts, adding slugs in router, adding links to llms.txt
-        create a page dedicated to creating an inquiry for google
     Location/Category Pages
+        ****option to not have search results on locale category pages
+        ****add media slider on features
         ***Check people also ask for category queries and modify content for locale-category pages accordingly
             Landing pages content ideas (make sure to spin to the specific locale and category) - regulations, venues, recommendations, faq, sub regions, regional culture, pricing expectation, hiring advice, equipment requirements
             FAQ schema
         **add somewhere on the page that bands can apply to be recommended on the page
         add pricing for the specific service of the category and location
+    ***improve links for community partners and listing features with proper link attirbutes noreferrer noopener and target plank
+    ***Add slider for affiliates and recommended vendor cards etc.
+    ***optimize llms.txt with lots of links and auto build it on request; add about and faq and other pages
+        add procedure for adding new locale category including adding posts, adding slugs in router, adding links to llms.txt
+        create a page dedicated to creating an inquiry for google
     **price estimator for live band in austin tx
     **Articles that focus on event type like "Bands in Austin, Texas for Corporate Event"
     **Link only to related categories in same city not all categories
+    **Preferred Vendor program or Ad space Launch Partnership program
+        Ad space and Luanch Partnership program for backlinks
+        include ad space in sidebars or at bottom of category pages certain pages have preferred ads; others are just random
     Get backlinks to category locale pages
         Swap links with local promoters, wedding planners, and other buyers for the locale page
             get partner backlinks (texas music office, chamber of commerce, vancerts, local sets, under the rock, interplanetary, A&R Foundation, Austin Chamber Music Center, Genesis, atxmusicians)

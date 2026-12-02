@@ -8,9 +8,9 @@
 
     <div class="col-span-10 flex flex-col-reverse max-md:grow md:flex-row md:items-center items-end gap-2 md:gap-6 lg:gap-12 justify-end min-h-[42px]">
         <?php if (empty($args['has_header_search'])) {
-            echo get_template_part('template-parts/search/desktop-header-search-bar', '', []); ?>
+            get_template_part('template-parts/search/desktop-header-search-bar', '', []); ?>
         <?php } ?>
-        <?php echo get_template_part('template-parts/menus/desktop-header-nav-bar', '', []); ?>
+        <?php get_template_part('template-parts/menus/desktop-header-nav-bar', '', []); ?>
 
         <div class="flex items-center gap-2 shrink-0">
             <div class="flex items-center">
@@ -32,7 +32,7 @@
             >Sign Up</button>
             <?php } ?>
 
-            <?php echo get_template_part('template-parts/menus/desktop-header-nav-dropdown', '', []); ?>
+            <?php if (is_user_logged_in()) { get_template_part('template-parts/menus/desktop-header-nav-dropdown', '', []); } ?>
         </div>
     </div>
 </div>

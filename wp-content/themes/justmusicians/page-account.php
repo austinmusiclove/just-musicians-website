@@ -37,7 +37,7 @@ get_header();
 
                     <!-- Heading -->
                     <div class="mb-6 md:mb-14 flex justify-between items-center flex-row">
-                        <a href="/account"><h1 class="font-bold text-22 sm:text-25">Account Settings</h1></a>
+                        <h1 class="font-bold text-22 sm:text-25">Account Settings</h1>
                     </div>
 
                     <?php if (!is_user_logged_in()) { ?>
