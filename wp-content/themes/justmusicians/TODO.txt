@@ -6,10 +6,17 @@ Critical bugs
 SEO
     Location/Category Pages
         ****option to not have search results on locale category pages
-        ****add media slider on features
+        ****support recommendation with no listing attached; need separate title and maybe video
         ***Check people also ask for category queries and modify content for locale-category pages accordingly
             Landing pages content ideas (make sure to spin to the specific locale and category) - regulations, venues, recommendations, faq, sub regions, regional culture, pricing expectation, hiring advice, equipment requirements
             FAQ schema
+            FAQ for each category
+                hiring advice
+                equipment requirements (do harpists typically bring their own harp?)
+                how far in advance to book
+            FAQ specific to category and location
+                what are the music venues in town for this category/genre?
+                typical cost
         **add somewhere on the page that bands can apply to be recommended on the page
         add pricing for the specific service of the category and location
     ***improve links for community partners and listing features with proper link attirbutes noreferrer noopener and target plank

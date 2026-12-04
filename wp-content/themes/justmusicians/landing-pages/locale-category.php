@@ -101,7 +101,7 @@ get_template_part('template-parts/search/search-page', '', [
 get_template_part('template-parts/landing-pages/recommendations', '', [
     'post_id'       => $post_id,
     'heading'       => "Featured $category_name For Hire in $locale_name, $region_name",
-    'description'   => "A human-curated collection of exceptional $category_name available for hire in the $locale_name, $region_name area.",
+    'description'   => "I'm John Filippone, the author of HireMusicians.com. And these are some of my favorite $category_name available for hire in the $locale_name, $region_name area. None of these musicians are placed here as a sponsorship or ad of any kind. They're placed here purley because they are a particularly good fit for this page and because I think they deserve to be highlighted.",
 ]);
 
 // Content
