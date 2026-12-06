@@ -1,12 +1,15 @@
 Critical bugs
+    if you type non listing post id in to lid on listing form url, it gives wp error not redirect
     figure out why jenandersmusic@gmail.com could not sign up with username password but could with google. sign up submit button flashed and went back to normal and no err message
     **figure out why i'm getting tons of requests for artist and performance pages; is it my aws server doing something?
     Make sure i am compliant with laws on cookies (google analytics)
     Add customer support page
 SEO
     Location/Category Pages
+        ****soul bands page priority listings not working when page=1 is in the url; elliot should be on top; all pages need to use priority listings method
         ****option to not have search results on locale category pages
-        ****support recommendation with no listing attached; need separate title and maybe video
+        ***get video schema on features
+        ***support recommendation with no listing attached; need separate title and maybe video
         ***Check people also ask for category queries and modify content for locale-category pages accordingly
             Landing pages content ideas (make sure to spin to the specific locale and category) - regulations, venues, recommendations, faq, sub regions, regional culture, pricing expectation, hiring advice, equipment requirements
             FAQ schema

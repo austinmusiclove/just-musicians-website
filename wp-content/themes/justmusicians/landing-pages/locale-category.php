@@ -2,6 +2,7 @@
 
 // Post data
 $post_id = get_the_ID();
+if (get_post_type($post_id) != 'lc-landing') { wp_safe_redirect(site_url()); }
 $title            = get_post_meta($post_id, 'title', true);
 $description      = get_post_meta($post_id, 'description', true);
 $url_path         = get_post_meta($post_id, 'url_path', true);
@@ -15,22 +16,6 @@ $region_name      = get_post_meta($region_post, 'name', true);
 $locale_name      = get_post_meta($locale_post, 'name', true);
 $category_name    = get_post_meta($category_post, 'plural_name', true);
 $category_slug    = get_post_meta($category_post, 'taxonomy_slug', true);
-
-// Set meta title and description
-/* Replaced by SEO plugin
-$meta_title       = get_post_meta($post_id, 'meta_title', true);
-$meta_description = get_post_meta($post_id, 'meta_description', true);
-if ( ! empty( $meta_title ) ) {
-    add_filter( 'pre_get_document_title', function ( $title ) use ( $meta_title ) {
-            return esc_html( $meta_title );
-    });
-}
-if ( ! empty( $meta_description ) ) {
-    add_action( 'wp_head', function () use ( $meta_description ) {
-        echo '<meta name="description" content="' . esc_attr( $meta_description ) . '">' . "\n";
-    }, 1);
-}
- */
 
 $location_label = $locale_name . ', ' . $region_name;
 $locale_lat = null;
