@@ -11,6 +11,7 @@ $lat = !empty($_GET['lat']) ? $_GET['lat'] : null;
 $lng = !empty($_GET['lng']) ? $_GET['lng'] : null;
 $location_label = $_GET['location_label'] ?? null;
 $postal_codes = !empty($_GET['postal_codes']) ? array_map('sanitize_text_field', (array) $_GET['postal_codes']) : [];
+$priority_listings = !empty($_GET['priority_listings']) ? array_map('sanitize_text_field', (array) $_GET['priority_listings']) : [];
 
 $detected_location = null;
 if (empty($lat) || empty($lng)) {
@@ -40,6 +41,7 @@ $result = get_listings([
     'verified'          => !empty($_GET['verified']) ? $_GET['verified'] : null,
     'ensemble_size'     => !empty($_GET['ensemble_size']) ? $_GET['ensemble_size'] : [],
     'postal_codes'      => $postal_codes,
+    'priority_listings' => $priority_listings,
     'page'              => $page,
 ]);
 $listings               = $result['listings'];

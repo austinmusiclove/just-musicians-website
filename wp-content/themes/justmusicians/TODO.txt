@@ -6,7 +6,6 @@ Critical bugs
     Add customer support page
 SEO
     Location/Category Pages
-        ****soul bands page priority listings not working when page=1 is in the url; elliot should be on top; all pages need to use priority listings method
         ****option to not have search results on locale category pages
         ***get video schema on features
         ***support recommendation with no listing attached; need separate title and maybe video

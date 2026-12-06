@@ -85,6 +85,9 @@ $result_page     = $result ? $result['page']            : null;
         <?php foreach ($postal_codes as $postal_code) { ?>
             <input type="hidden" name="postal_codes[]" value="<?php echo $postal_code; ?>" />
         <?php } ?>
+        <?php foreach ($priority_listings as $priority_listing) { ?>
+            <input type="hidden" name="priority_listings[]" value="<?php echo $priority_listing; ?>" />
+        <?php } ?>
         <div id="content" class="grow flex flex-col relative">
             <div class="container md:grid md:grid-cols-9 xl:grid-cols-12 gap-8 lg:gap-12">
                 <div class="hidden md:col-span-3 border-r border-black/20 pr-8 md:flex flex-row">
