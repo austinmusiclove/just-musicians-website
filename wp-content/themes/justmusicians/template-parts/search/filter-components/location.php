@@ -40,6 +40,8 @@ $distance_input_ref = $device . 'DistanceInput';
             <option value="60">60 mile radius</option>
             <option value="100">100 mile radius</option>
             <option value="200">200 mile radius</option>
+            <option value="500">500 mile radius</option>
+            <option value="1000">1000 mile radius</option>
             <option value="2000">2000 mile radius</option>
         </select>
     </div>
