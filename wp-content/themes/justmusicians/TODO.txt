@@ -415,6 +415,7 @@ UX
     add name aliases so that "bob and" name search in active search results can match "Bob & Tanner" with the alias "Bob and Tanner" or maybe interchange & and and always. idk; maybe as part of keywords and do regular search from active serach instead of name search (solved by keyword taxonomy in post content?)
     password reset: use html api for requesting reset so that user can see the updated message or make the modal open after post is processed so they can see it
 Security
+    **add captcha to account signup and/or listing creation
     audit rest api inputs and html api inputs
     use temporary code for email verification instead of account identifier
     if user is logged out because session times out, make sure that operations that require auth don't work between the session expiring and refreshing

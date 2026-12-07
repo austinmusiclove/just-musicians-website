@@ -47,6 +47,7 @@ get_template_part('template-parts/search/search-page', '', [
     'lng'              => $lng,
     'page'             => isset($_GET['lpage']) ? max(1, (int)$_GET['lpage']) : 1,
     'pagination_base'  => 'search-live-musicians/',
+    'distance_miles'   => 2000,
 ]);
 
 get_footer();
