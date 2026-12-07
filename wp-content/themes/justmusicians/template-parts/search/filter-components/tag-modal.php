@@ -4,7 +4,7 @@
     ></div>
 
     <div class="bg-white relative w-full h-full pt-20 px-4 sm:px-8 md:px-20 pb-20 md:max-h-[550px] max-w-[780px]">
-        <img data-trigger="filter" class="close-button opacity-60 hover:opacity-100 absolute top-2 right-2 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>"
+        <img data-trigger="filter" class="close-button opacity-60 hover:opacity-100 absolute top-2 right-2 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>" alt="Close Modal"
             x-on:click="<?php echo $args['x-show']; ?> = ! <?php echo $args['x-show']; ?>; tagModalSearchQuery = '';"
         />
 

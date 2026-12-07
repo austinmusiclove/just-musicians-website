@@ -12,7 +12,7 @@
         ></div>
 
         <!-- X button -->
-        <img class="close-button opacity-60 hover:opacity-100 absolute top-2 right-2 cursor-pointer"
+        <img class="close-button opacity-60 hover:opacity-100 absolute top-2 right-2 cursor-pointer" alt="Close Modal"
             src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>"
             x-on:click="_tryExitInquiryModal()"
         />

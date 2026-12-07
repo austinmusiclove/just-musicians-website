@@ -33,7 +33,7 @@
                 <div class="flex items-center border border-black/20 pl-3 pr-1 h-8 rounded-full">
                     <span class="text-14 w-fit" x-text="tag"></span>
                     <button type="button" class="opacity-50 hover:opacity-100" x-on:click="removeTag(tag)">
-                        <img class="h-6" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg'; ?>" />
+                        <img class="h-6" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg'; ?>" alt="Remove tag" />
                     </button>
                 </div>
             </div>
@@ -44,7 +44,7 @@
             <button type="button" class="w-fit" x-on:click="showDropdown = true">
                 <div class="flex items-center border border-black/20 pl-3 pr-2 h-8 rounded-full">
                     <span class="text-14 w-fit">Add an option</span>
-                    <img class="w-4 h-4 ml-2" src="<?php echo get_template_directory_uri() . '/lib/images/icons/chevron-down.svg'; ?>" />
+                    <img class="w-4 h-4 ml-2" src="<?php echo get_template_directory_uri() . '/lib/images/icons/chevron-down.svg'; ?>" alt="" />
                 </div>
             </button>
             <ul class="absolute z-10 top-full bg-white border border-black/40 rounded-md shadow-sm max-h-60 overflow-y-auto w-full"

@@ -2,7 +2,7 @@
 <section class="flex flex-col gap-5">
 
     <div class="flex items-center gap-2">
-        <img class="h-7 sm:h-8 opacity-80" src="<?php echo get_template_directory_uri() . '/lib/images/icons/contact-info.svg'; ?>" />
+        <img class="h-7 sm:h-8 opacity-80" src="<?php echo get_template_directory_uri() . '/lib/images/icons/contact-info.svg'; ?>" alt="" />
         <h2 class="text-20 sm:text-25 font-bold">Contact Information and Links</h2>
     </div>
 
@@ -12,13 +12,13 @@
             <!-- Email -->
             <div class="grow relative">
                 <label for="listing_email" class="mb-1 inline-block">Email <span class="text-red">*</span> (not public)</label>
-                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/email.svg'; ?>" />
+                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/email.svg'; ?>" alt="" />
                 <input class="has-icon" type="text" id="listing_email" name="listing_email" autocomplete="email" placeholder="example@example.com" title="example@example.com" required x-model="pEmail" >
             </div>
             <!-- Phone -->
             <div class="grow relative">
                 <label for="phone" class="mb-1 inline-block">Phone (not public)</label><br>
-                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/phone.svg'; ?>" />
+                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/phone.svg'; ?>" alt="" />
                 <input class="has-icon" type="tel" id="phone" name="phone" autocomplete="tel-national"
                         placeholder="(555) 555-5555" maxlength="14"
                         title="Format: (555) 555-5555"
@@ -29,7 +29,7 @@
             <!-- Website -->
             <div class="grow relative">
                 <label for="website" class="mb-1 inline-block">Website</label>
-                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/website.svg'; ?>" />
+                <img class="h-5 absolute bottom-2.5 left-3" src="<?php echo get_template_directory_uri() . '/lib/images/icons/website.svg'; ?>" alt="" />
                 <input class="has-icon" type="text" id="website" name="website" placeholder="https://" x-model="pWebsite" >
 
             </div>

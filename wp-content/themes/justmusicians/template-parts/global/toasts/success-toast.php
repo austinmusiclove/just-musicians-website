@@ -14,5 +14,5 @@
     <?php if (!empty($args['message'])) { ?> x-init="$nextTick(() => { $dispatch('<?php echo $toast_event; ?>', { 'message': '<?php echo $args['message']; ?>'}); })" <?php } ?>
 >
     <span x-text="message"></span>
-    <img class="close-button opacity-60 hover:opacity-100 absolute top-0.5 right-0.5 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>" x-on:click="show = false"/>
+    <img class="close-button opacity-60 hover:opacity-100 absolute top-0.5 right-0.5 cursor-pointer" src="<?php echo get_template_directory_uri() . '/lib/images/icons/close-small.svg';?>" x-on:click="show = false" alt="Close Toast" />
 </div>
